@@ -4,6 +4,8 @@
 
 **Vos musiques, votre écran, et les téléphones de vos invités comme télécommandes.**
 
+🌐 **[Découvrir le site officiel — présentation détaillée, fonctionnalités et téléchargements](https://karaoke-app-eqw.pages.dev)**
+
 Python 3.10+ · Windows · macOS · Linux · Docker · Interface en français
 
 [Aperçu](#-aperçu) · [Fonctions](#-fonctionnalités) · [Installation](#-installation) · [Utilisation](#-première-soirée) · [Dépannage](#-dépannage)
